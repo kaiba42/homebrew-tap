@@ -1,6 +1,6 @@
 cask "tailviewer" do
-  version "0.9.5"
-  sha256 "4d44bc1afa92953d43286ee847fe7f67b1fa5f793cda689ac047e631ecd8950b"
+  version "0.9.6"
+  sha256 "084d5f919e2860348b38264e797acd5b989916beca8d5dbf2966aed5014ec647"
 
   url "https://github.com/kaiba42/homebrew-tap/releases/download/tailviewer-v#{version}/TailViewer-#{version}.dmg"
   name "TailViewer"
